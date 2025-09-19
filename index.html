@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working on Strings</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+
+    <div class="container">
+        <h1>BASIC INFORMATION</h1>
+        <div class="container2">
+            <form>
+                <input type="text" placeholder="NAME" id="name"><br>
+                <input type="number" placeholder="AGE" id="age"><br>
+                <input type="text" placeholder="SCHOOL" id="school"><br>
+                <br><button py-click="generatemessage"type="button">Generate Message</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="container3"><pre><div id="output"></div></pre></div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
